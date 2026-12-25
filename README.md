@@ -5,7 +5,7 @@
 ![Target](https://img.shields.io/badge/Target-Android%2017%20AOSP-brightgreen?style=flat-square)
 ![Root](https://img.shields.io/badge/Root-Magisk%20%7C%20KernelSU%20%7C%20APatch-orange?style=flat-square)
 
-Central hub for all unofficial **Redmi K60 Pro (`socrates`)** camera ports, media modules, LSPosed tweaks, GCam configs, and custom recoveries built and maintained for **Android 17 AOSP** custom ROMs (LineageOS 24, crDroid 17, etc.).
+Central hub for all unofficial **Redmi K60 Pro (`socrates`)** camera ports, media modules, LSPosed tweaks, GCam configs, and custom recoveries built and tested on **LineageOS 24 (Android 17)** with **KernelSU Next** (should also work on **crDroid 17** and similar Android 17 AOSP ROMs).
 
 ---
 
@@ -85,12 +85,14 @@ Unofficial **TWRP v9.0** port for Redmi K60 Pro (`socrates`) built and tested on
 
 ## Recommended Setup Order (Android 17 AOSP)
 
-1. **Custom Recovery:** Flash [OrangeFox R11.3](https://github.com/yasin-yildirim-statistics/Redmi-K60-Pro-OrangeFox-Unofficial) or [TWRP v9.0](https://github.com/yasin-yildirim-statistics/Redmi-K60-Pro-TWRP-Unofficial).
-2. **Camera:** Flash [HyperOS 3 Camera Port](https://github.com/yasin-yildirim-statistics/Redmi-K60-Pro-Hyperos-Camera) in Magisk / KernelSU Next / APatch and reboot.
+1. **Custom Recovery:** Flash [OrangeFox R11.3](https://github.com/yasin-yildirim-statistics/Redmi-K60-Pro-OrangeFox-Unofficial) *(recommended)*.
+2. **Camera:** Flash [HyperOS 3 Camera Port](https://github.com/yasin-yildirim-statistics/Redmi-K60-Pro-Hyperos-Camera) in KernelSU Next (or Magisk / APatch) and reboot.
 3. **Gallery (Optional):** Flash your preferred package from [HyperOS Gallery & HyperCore Fix](https://github.com/yasin-yildirim-statistics/Redmi-K60-Pro-HyperOS-Gallery).
 4. **Extras (Optional):** Install [Socrates WA Cam Redirect](https://github.com/yasin-yildirim-statistics/Redmi-K60-Pro-WhatsApp-Cam-Redirect) via LSPosed for MIVI quality in WhatsApp, and/or load the [BSG MGC 9.6 Config](https://github.com/yasin-yildirim-statistics/Redmi-K60-Pro-GCam-Config) for Google Camera.
 
 ---
 
 > [!WARNING]
-> **Disclaimer:** All repositories listed here are **unofficial** community projects and are not affiliated with Xiaomi, OrangeFox, TWRP, or LineageOS. They are built and tested primarily on **Redmi K60 Pro (`socrates`)** running **Android 17 AOSP (LineageOS 24 / crDroid 17)**. Always back up your data before flashing — you are solely responsible for any issues that may occur.
+> **Disclaimer:** All repositories listed here are **unofficial** community projects and are not affiliated with Xiaomi, OrangeFox, TWRP, or LineageOS.
+> - **Tested Environment:** Built and tested **exclusively on LineageOS 24 (Android 17)** with **KernelSU Next**. They should also work on **crDroid 17** (and other Android 17 AOSP ROMs / root managers), but have not been directly tested there.
+> - Always back up your data before flashing — you are solely responsible for any issues that may occur.
