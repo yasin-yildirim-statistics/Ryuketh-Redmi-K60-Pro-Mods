@@ -5,7 +5,7 @@
 ![Target](https://img.shields.io/badge/Target-Android%2017%20AOSP-brightgreen?style=flat-square)
 ![Root](https://img.shields.io/badge/Root-Magisk%20%7C%20KernelSU%20%7C%20APatch-orange?style=flat-square)
 
-Central hub for all unofficial **Redmi K60 Pro (`socrates`)** camera ports, media modules, LSPosed tweaks, GCam configs, and custom recoveries built and tested on **LineageOS 24 (Android 17)** with **KernelSU Next** (should also work on **crDroid 17** and similar Android 17 AOSP ROMs).
+Central hub for all unofficial **Redmi K60 Pro (`socrates`)** camera ports, media modules, LSPosed tweaks, GCam configs, custom recoveries, and multi-OS container ports built and tested on **LineageOS 24 (Android 17)** with **KernelSU Next** (should also work on **crDroid 17** and similar Android 17 AOSP ROMs).
 
 ---
 
@@ -13,11 +13,11 @@ Central hub for all unofficial **Redmi K60 Pro (`socrates`)** camera ports, medi
 
 | # | Project | Type | Latest Release | Summary |
 | :-: | :--- | :--- | :-: | :--- |
-| 1 | [**HyperOS 3 Camera Port**](https://github.com/yasin-yildirim-statistics/Redmi-K60-Pro-Hyperos-Camera) | Magisk / KSU / APatch | [![Release](https://img.shields.io/github/v/release/yasin-yildirim-statistics/Redmi-K60-Pro-Hyperos-Camera?style=flat-square&label=)](https://github.com/yasin-yildirim-statistics/Redmi-K60-Pro-Hyperos-Camera/releases) | Native HyperOS 3 (`OS3.0.304.0`) MiuiCamera with full MIVI 2.0 processing for Android 17 AOSP. |
-| 2 | [**HyperOS Gallery & HyperCore Fix**](https://github.com/yasin-yildirim-statistics/Redmi-K60-Pro-HyperOS-Gallery) | Magisk / KSU / APatch | [![Release](https://img.shields.io/github/v/release/yasin-yildirim-statistics/Redmi-K60-Pro-HyperOS-Gallery?style=flat-square&label=)](https://github.com/yasin-yildirim-statistics/Redmi-K60-Pro-HyperOS-Gallery/releases) | Camera-safe HyperCore framework, De-Googled / Stock HyperOS Gallery, and Android 17 Media Editor fix. |
+| 1 | [**HyperOS 3 Camera Port**](https://github.com/yasin-yildirim-statistics/Redmi-K60-Pro-Hyperos-Camera) | Magisk / KSU / APatch | [![Release](https://img.shields.io/github/v/release/yasin-yildirim-statistics/Redmi-K60-Pro-Hyperos-Camera?style=flat-square&label=)](https://github.com/yasin-yildirim-statistics/Redmi-K60-Pro-Hyperos-Camera/releases) | Native HyperOS 3 (`OS3.0.304.0`) MiuiCamera with MIVI 2.0, Minimal/Lite/Full builds, and WebUI OTA channel switcher. |
+| 2 | [**HyperOS Gallery & HyperCore Fix**](https://github.com/yasin-yildirim-statistics/Redmi-K60-Pro-HyperOS-Gallery) | Magisk / KSU / APatch | [![Release](https://img.shields.io/github/v/release/yasin-yildirim-statistics/Redmi-K60-Pro-HyperOS-Gallery?style=flat-square&label=)](https://github.com/yasin-yildirim-statistics/Redmi-K60-Pro-HyperOS-Gallery/releases) | Camera-safe HyperCore, De-Googled / Stock HyperOS Gallery, A17 Media Editor fix, and WebUI channel switcher. |
 | 3 | [**Socrates WA Cam Redirect**](https://github.com/yasin-yildirim-statistics/Redmi-K60-Pro-WhatsApp-Cam-Redirect) | LSPosed Module | [![Release](https://img.shields.io/github/v/release/yasin-yildirim-statistics/Redmi-K60-Pro-WhatsApp-Cam-Redirect?style=flat-square&label=)](https://github.com/yasin-yildirim-statistics/Redmi-K60-Pro-WhatsApp-Cam-Redirect/releases) | Redirects WhatsApp's in-app camera to HyperOS 3 Camera for full MIVI photo quality without patching WhatsApp. |
 | 4 | [**Google Camera (BSG MGC 9.6) Config**](https://github.com/yasin-yildirim-statistics/Redmi-K60-Pro-GCam-Config) | GCam XML Config | [![Release](https://img.shields.io/github/v/release/yasin-yildirim-statistics/Redmi-K60-Pro-GCam-Config?style=flat-square&label=)](https://github.com/yasin-yildirim-statistics/Redmi-K60-Pro-GCam-Config/releases) | Live-verified max-quality BSG MGC 9.6 XML config tuned for `socrates` (IMX800 / OV08D10 / OV16A1Q). |
-| 5 | [**OrangeFox Recovery R11.3 (Unofficial)**](https://github.com/yasin-yildirim-statistics/Redmi-K60-Pro-OrangeFox-Unofficial) | Custom Recovery | [![Release](https://img.shields.io/github/v/release/yasin-yildirim-statistics/Redmi-K60-Pro-OrangeFox-Unofficial?style=flat-square&label=)](https://github.com/yasin-yildirim-statistics/Redmi-K60-Pro-OrangeFox-Unofficial/releases) | Unofficial OrangeFox R11.3 with working touch, KeyMint V2 `/data` decryption, and built-in KernelSU-Next support. |
+| 5 | [**OrangeFox Recovery R11.3 (Unofficial)**](https://github.com/yasin-yildirim-statistics/Redmi-K60-Pro-OrangeFox-Unofficial) | Custom Recovery | [![Release](https://img.shields.io/github/v/release/yasin-yildirim-statistics/Redmi-K60-Pro-OrangeFox-Unofficial?style=flat-square&label=)](https://github.com/yasin-yildirim-statistics/Redmi-K60-Pro-OrangeFox-Unofficial/releases) | Unofficial OrangeFox R11.3 with KeyMint V2 `/data` decryption, dual-slot KernelSU-Next installer, and Auto-OTA protector v3.0. |
 | 6 | [**TWRP v9.0 (Unofficial)**](https://github.com/yasin-yildirim-statistics/Redmi-K60-Pro-TWRP-Unofficial) | Custom Recovery | [![Release](https://img.shields.io/github/v/release/yasin-yildirim-statistics/Redmi-K60-Pro-TWRP-Unofficial?style=flat-square&label=)](https://github.com/yasin-yildirim-statistics/Redmi-K60-Pro-TWRP-Unofficial/releases) | Unofficial TWRP v9.0 port for Android 17 with KeyMint V2 `/data` pattern/PIN decryption. |
 | 7 | [**OneOS (Multi-OS Container Port)**](https://github.com/yasin-yildirim-statistics/Redmi-K60-Pro-OneOS) | Root App (APK) | [![Release](https://img.shields.io/github/v/release/yasin-yildirim-statistics/Redmi-K60-Pro-OneOS?style=flat-square&label=)](https://github.com/yasin-yildirim-statistics/Redmi-K60-Pro-OneOS/releases) | Run a second Android OS (ColorOS 17, HyperOS, Pixel, Nothing OS, OriginOS, etc.) alongside LineageOS 24 without flashing. |
 
@@ -30,8 +30,8 @@ Central hub for all unofficial **Redmi K60 Pro (`socrates`)** camera ports, medi
 
 Ports the native **HyperOS 3 (`OS3.0.304.0.WMKCNXM`) MiuiCamera** directly from Redmi K60 Pro (`socrates`) to Android 17 AOSP ROMs.
 - Enables full **MIVI 2.0** rear and front photo processing (full-res `4096x3072`, Night, HDR, Portrait, Pro, 0.6x Ultrawide, 8K Video).
-- Bundles dropped `/odm` camera plugins/blobs via OverlayFS (future-proofed for LineageOS commit `518743`).
-- Includes Android 17 SEPolicy rules, 16KB page-aligned `.so` libraries, global mount namespace support, and removes the Chinese Leica/permissions startup toast.
+- Available in **3 packages** — **Minimal** (~120 MB), **Lite** (~310 MB, recommended; includes LineageOS Dec 2026+ dropped camera blobs + Motion Tracking Focus crash guard), and **Full** (~405 MB; adds all 11 Motion Tracking Focus AI models + AI Deblur models).
+- Includes a touchscreen **KernelSU / KernelSU Next / APatch WebUI** for one-tap switching between Minimal, Lite, and Full OTA update channels, plus `libmiai_deblur.so` crash fix, Android 17 SEPolicy, 16KB page-aligned `.so` libraries, and startup toast removal.
 
 ---
 
@@ -41,7 +41,7 @@ Ports the native **HyperOS 3 (`OS3.0.304.0.WMKCNXM`) MiuiCamera** directly from 
 Brings **HyperOS Gallery 4.3.1.15**, **MiMediaEditor 2.3.0.9.1**, and a **camera-safe HyperCore** framework to Android 17 AOSP without breaking camera apps.
 - Strips conflicting legacy Adreno 640 OpenCL libraries and CTA props so HyperOS Camera, GCam, and Stock Camera continue working at full resolution.
 - Patches the Android 17 `ResourcesManager` reflection crash in `MiMediaEditor` so photo editing works reliably.
-- Available in 3 packages: **HyperCore Fix only**, **De-Googled Gallery** (Google Photos banners/prompts removed), or **Stock Gallery**.
+- Available in **3 packages** (**HyperCore Fix only**, **De-Googled Gallery**, or **Stock Gallery**) with a touchscreen **KernelSU / KernelSU Next / APatch WebUI** to switch OTA channels with one tap.
 
 ---
 
@@ -71,7 +71,8 @@ A live-verified **BSG `MGC_9.6.080_V54`** configuration tailored specifically fo
 
 Unofficial **OrangeFox R11.3** port for Redmi K60 Pro (`socrates`) built and tested on **LineageOS 24.0 (Android 17, Kernel `5.15.223`)**.
 - Working touchscreen, English default UI, `/sdcard` access, and KeyMint V2 `/data` pattern/PIN decryption.
-- Includes a built-in **"Install KernelSU Next after flashing"** ROM-install option (`android13-5.15` LKM) and the **`Socrates_Keep_OrangeFox_KSU.zip`** Auto-OTA protector module.
+- Built-in **"Install KernelSU Next after flashing"** ROM-install option now patches **both A and B slots** (`android13-5.15` LKM).
+- Includes the **Auto-OTA Protector v3.0** module (`--kmi android13-5.15` + `blockdev --setrw` fix) with in-app KernelSU-Next OTA `updateJson` support.
 
 ---
 
