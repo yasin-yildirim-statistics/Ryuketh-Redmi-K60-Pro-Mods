@@ -19,6 +19,7 @@ Central hub for all unofficial **Redmi K60 Pro (`socrates`)** camera ports, medi
 | 4 | [**Google Camera (BSG MGC 9.6) Config**](https://github.com/yasin-yildirim-statistics/Redmi-K60-Pro-GCam-Config) | GCam XML Config | [![Release](https://img.shields.io/github/v/release/yasin-yildirim-statistics/Redmi-K60-Pro-GCam-Config?style=flat-square&label=)](https://github.com/yasin-yildirim-statistics/Redmi-K60-Pro-GCam-Config/releases) | Live-verified max-quality BSG MGC 9.6 XML config tuned for `socrates` (IMX800 / OV08D10 / OV16A1Q). |
 | 5 | [**OrangeFox Recovery R11.3 (Unofficial)**](https://github.com/yasin-yildirim-statistics/Redmi-K60-Pro-OrangeFox-Unofficial) | Custom Recovery | [![Release](https://img.shields.io/github/v/release/yasin-yildirim-statistics/Redmi-K60-Pro-OrangeFox-Unofficial?style=flat-square&label=)](https://github.com/yasin-yildirim-statistics/Redmi-K60-Pro-OrangeFox-Unofficial/releases) | Unofficial OrangeFox R11.3 with working touch, KeyMint V2 `/data` decryption, and built-in KernelSU-Next support. |
 | 6 | [**TWRP v9.0 (Unofficial)**](https://github.com/yasin-yildirim-statistics/Redmi-K60-Pro-TWRP-Unofficial) | Custom Recovery | [![Release](https://img.shields.io/github/v/release/yasin-yildirim-statistics/Redmi-K60-Pro-TWRP-Unofficial?style=flat-square&label=)](https://github.com/yasin-yildirim-statistics/Redmi-K60-Pro-TWRP-Unofficial/releases) | Unofficial TWRP v9.0 port for Android 17 with KeyMint V2 `/data` pattern/PIN decryption. |
+| 7 | [**OneOS (Multi-OS Container Port)**](https://github.com/yasin-yildirim-statistics/Redmi-K60-Pro-OneOS) | Root App (APK) | [![Release](https://img.shields.io/github/v/release/yasin-yildirim-statistics/Redmi-K60-Pro-OneOS?style=flat-square&label=)](https://github.com/yasin-yildirim-statistics/Redmi-K60-Pro-OneOS/releases) | Run a second Android OS (ColorOS 17, HyperOS, Pixel, Nothing OS, OriginOS, etc.) alongside LineageOS 24 without flashing. |
 
 ---
 
@@ -80,6 +81,18 @@ Unofficial **OrangeFox R11.3** port for Redmi K60 Pro (`socrates`) built and tes
 Unofficial **TWRP v9.0** port for Redmi K60 Pro (`socrates`) built and tested on **LineageOS 24.0 (Android 17, Kernel `5.15.223`)**.
 - Supports KeyMint V2 `/data` pattern/PIN decryption on Android 17.
 - Provided as both standalone Fastboot `.img` and dual-slot (`recovery_a` + `recovery_b`) recovery-flashable `.zip`.
+
+---
+
+## Multi-OS / Container Ports
+
+### 7. [OneOS (Multi-OS Container Port)](https://github.com/yasin-yildirim-statistics/Redmi-K60-Pro-OneOS)
+> **Downloads:** [GitHub Releases](https://github.com/yasin-yildirim-statistics/Redmi-K60-Pro-OneOS/releases) · **Type:** Root App (APK)
+
+Ports [`fahadalijaved/OneOS`](https://github.com/fahadalijaved/OneOS) from Samsung One UI to **Redmi K60 Pro (`socrates`, SM8550)** running **LineageOS 24 (Android 17)** with **KernelSU Next** — letting you hot-switch into a second Android system in a container without flashing anything.
+- Verified booting **ColorOS 17 (Find X9 Ultra IN)** with 1440×3200 @ 120Hz VRR display, 5G cellular, Wi-Fi, Bluetooth, Audio, and Camera2 (via GCam / Open Camera).
+- Includes automatic on-device `service-connectivity.jar` compatibility patching, LineageOS 24 AOSP `IInstalld` (55-method) support, and `PORTING_GUIDE.md` for easy upstream rebasing.
+- Return to LineageOS 24 anytime by holding **Volume Up + Volume Down for 3 seconds** or via the in-guest **OneOS** app. *(Experimental: back up data, remove host screen lock before switching, and do not enroll guest fingerprints.)*
 
 ---
 
